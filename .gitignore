@@ -1,0 +1,9 @@
+.metadata/
+build/
+target/
+bin/
+*.class
+*.log
+.DS_Store
+.env
+.idea/
